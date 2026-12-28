@@ -1,0 +1,74 @@
+{
+  "bpc-157-tb-500-20mg": {
+    "full": {
+      "url": "/product-media/peptides-skin-bpc-157-tb-500-20mg-1024-74c865222f72.avif","medium":"/product-media/vial-750-fa7ff9f542e34394.avif",
+      "w": 1024,
+      "h": 1024
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-bpc-157-tb-500-20mg-540-2ba8378cb9dd.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "aod-9604-5mg": {
+    "full": {
+      "url": "/product-media/peptides-skin-aod-9604-5mg-1024-9d7309702159.avif","medium":"/product-media/vial-750-2d7d668a61cb289f.avif",
+      "w": 1024,
+      "h": 1024
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-aod-9604-5mg-540-f20d6c146441.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "ghk-cu-100mg": {
+    "full": {
+      "url": "/product-media/peptides-skin-ghk-cu-100mg-1248-6ea7b0935e1f.avif","medium":"/product-media/vial-750-4b80d33e02b1a09a.avif",
+      "w": 1248,
+      "h": 1248
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-ghk-cu-100mg-540-c2a2168fa7f0.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "cjc-dac-10mg": {
+    "full": {
+      "url": "/product-media/peptides-skin-cjc-dac-10mg-500-116842a9a39d.webp",
+      "w": 500,
+      "h": 500
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-cjc-dac-10mg-500-116842a9a39d.webp",
+      "w": 500,
+      "h": 500
+    }
+  },
+  "tesamorelin-10mg": {
+    "full": {
+      "url": "/product-media/peptides-skin-tesamorelin-10mg-500-1655e5c7fe37.webp",
+      "w": 500,
+      "h": 500
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-tesamorelin-10mg-500-1655e5c7fe37.webp",
+      "w": 500,
+      "h": 500
+    }
+  },
+  "cagrisema-20mg": {
+    "full": {
+      "url": "/product-media/peptides-skin-cagrisema-20mg-500-1ce3598514b4.webp",
+      "w": 500,
+      "h": 500
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-cagrisema-20mg-500-1ce3598514b4.webp",
+      "w": 500,
+      "h": 500
+    }
+  }
+}

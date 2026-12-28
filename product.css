@@ -1,0 +1,73 @@
+.pd-banner,.pd-warning,.pd-gold,.pd-step,.pd-step button,.pd-nav,.pd-brand,.pd-dots{display:flex;align-items:center;justify-content:center}
+.pd-banner,.pd-warning,.pd-gold{background:#e8c36f;color:#080c14;text-align:center}
+.pd-banner{height:30px;gap:6px;font:bold 12px Arial;letter-spacing:.35px}
+.pd-warning{padding:6px 22px;font:bold 11px/16px monospace;letter-spacing:2px}
+.pd-nav{position:relative;background:#040a16;height:114px;padding:0 28px;color:#e8c36f;justify-content:space-between;z-index:4}
+.pd-nav nav{display:flex;gap:16px;position:static;background:transparent}
+.pd-nav nav a{font:bold 12px monospace;text-transform:uppercase;letter-spacing:1.4px;color:inherit;padding:0}
+.pd-nav button{display:none}
+.pd-brand{position:absolute;left:50%;transform:translateX(-50%);flex-direction:column;gap:9px}
+.pd-brand span{font:bold 26px Georgia;letter-spacing:5px;text-transform:uppercase;border-bottom:2px solid;padding-bottom:2px;white-space:nowrap}
+.pd-brand b{color:#c6ced8}
+.pd-brand img{object-fit:contain}
+.ps-product-page{padding:32px 3%;font:14px/1.45 Arial,sans-serif;--gold:#e8c36f}
+.ps-product-page :is(h1,h2,h3,h4){font-family:Georgia,serif;letter-spacing:0;font-weight:400}
+.ps-image-card{position:relative;touch-action:pan-y pinch-zoom}
+.ps-image-card img{display:block;width:100%;aspect-ratio:1;object-fit:contain}
+.ps-image-card>button{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;left:14px}
+.ps-image-card>button+button{left:auto;right:14px}
+.pd-count,.pd-dots{position:absolute;bottom:22px;left:50%;transform:translateX(-50%)}
+.pd-count{background:#888;color:white;padding:5px 12px;font:bold 12px/18px Arial;border-radius:20px}
+.pd-dots{display:none}
+.pd-dots button{padding:5px}
+.pd-dots button:before{content:'';display:block;width:8px;height:8px;border-radius:50%;background:#1113}
+.pd-dots button[aria-pressed=true]:before{background:#111a}
+.pd-options{width:90%;padding:16px 12px 36px}
+.ps-product-page .pd-options h1{margin-bottom:36px!important;overflow-wrap:anywhere}
+.pd-options fieldset{padding:0;border:0;min-width:0;margin:0 0 15px}
+.pd-options legend{font:14px/20px Arial;padding:0 0 8px}
+.pd-sizes,.pd-packs{display:grid;gap:11px;grid-template-columns:repeat(var(--cols),minmax(0,1fr))}
+.pd-packs{gap:16px;margin-right:5px}
+.pd-options fieldset button{min-height:59px;border:1px solid #bdbdbd;border-radius:6px;font:600 13px/18px monospace;letter-spacing:1px;padding:6px;overflow-wrap:anywhere}
+.pd-options .pd-packs button{min-height:64px}
+.pd-options fieldset button:hover{border-color:#be902e}
+.pd-options fieldset button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:black;box-shadow:0 0 16px #d9ad543d}
+.ps-product-page .pd-packs small{display:block;font:9px monospace;margin-top:3px;color:#b4232d!important}
+.pd-price{font:bold 32px/40px monospace;text-align:center;color:#b4232d;margin:52px 0 20px}
+.pd-buy{display:grid;grid-template-columns:35% 1fr;gap:11px}
+.pd-step{background:#1b2436;box-shadow:0 2px 8px #0003;border:1px solid var(--gold);border-radius:6px;color:white}
+.pd-step input{appearance:textfield;width:36%;text-align:center;color:#fff;border:none;padding:0;background:none;font-weight:bold}
+.pd-step input::-webkit-inner-spin-button,.pd-step input::-webkit-outer-spin-button{appearance:none}
+.pd-step button{width:32%;height:100%;color:var(--gold)}
+.pd-gold{min-height:52px;font:bold 14px Arial;letter-spacing:.5px;gap:6px;border-radius:8px;text-transform:uppercase;width:100%}
+.pd-gold:hover{background:#dbad4a;color:#080c14}
+.pd-now{margin:11px 0 14px;font-weight:900}
+.ps-coa-request .pd-gold{min-height:44px;margin-top:10px}
+.ps-shipping-summary{background:#fffaf0;border:1px solid #ecd3a0;border-left:3px solid #cc9c43;border-radius:8px;padding:14px 16px;font:13px/1.55 Arial}
+.ps-shipping-summary p,.ps-shipping-summary ul{margin:0 0 6px}
+.ps-shipping-summary ul{padding-left:18px;list-style:disc}
+.ps-shipping-summary__title{font-weight:bold}
+.ps-product-page :is(.ps-shipping-summary,.pd-description,.ps-coa-request) a{text-decoration:underline}
+.pd-description{padding-top:12px;font:14px/1.55 Arial;overflow-wrap:anywhere;overflow-x:auto}
+.pd-description :is(h2,h3,h4){margin:14px 0 8px}
+.pd-description p{margin:0 0 10px}
+.pd-description table{width:100%;border-collapse:collapse;font-size:13px}
+.pd-description :is(th,td){padding:7px;border:1px solid #bdbdbd;text-align:left}
+.pd-description summary{cursor:pointer;font-weight:bold;padding:8px 0}
+.pd-description :is(img,article,section){max-width:100%}
+.pd-description :is(.ps-card,.ps-card *){color:#f3f4f6!important}
+.pd-test{font-size:13px;text-align:center}
+@media(max-width:1199px){.pd-nav button{display:block}.pd-nav nav{display:none}.pd-nav nav.open{display:flex;position:absolute;top:100%;left:0;flex-direction:column;padding:28px;background:#040a16;align-items:start;gap:24px}}
+@media(max-width:1100px){.pd-options{width:100%}}
+@media(max-width:749px){.pd-nav{padding:0 16px;height:112px}.pd-brand span{font-size:18px;letter-spacing:3px}.ps-product-page{padding:12px!important}.ps-image-card>button,.pd-count{display:none}.pd-dots{display:flex}.pd-packs{gap:9px}.pd-options fieldset button{padding:3px}.pd-price{font-size:28px}.pd-nav nav.open{width:100%}.pd-options input{font-size:16px}}
+.pd-notice{width:min(980px,94vw);padding:28px;background:#fff;color:#111827;border:1px solid #d1d5db;border-radius:18px;box-shadow:0 18px 60px #0003}
+.pd-notice::backdrop{background:#050b1a75}
+body:has(.pd-notice[open]){overflow:hidden}
+.pd-notice h2{font:normal clamp(22px,2.6vw,35px)/1.1 Georgia;text-align:center;margin:0;color:#dfa833;letter-spacing:0}
+.pd-notice p{font:clamp(16px,1.45vw,20px)/1.65 Arial;margin:14px 0 18px}
+.pd-notice button{display:block;border-radius:16px;width:100%;min-height:64px;font:bold clamp(16px,1.6vw,22px) Arial;color:white;background:#0d8aa5}
+.pd-notice button+button{margin-top:12px;background:#111827}
+@media(max-width:749px){.pd-notice{padding:20px}.pd-nav{height:168px}.pd-brand span{font-size:20px}}
+.pd-sizes button{padding-inline:18px!important}
+@media(max-width:365px){.pd-sizes button{padding-inline:6px!important}}
+.pd-price{letter-spacing:1px}

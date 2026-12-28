@@ -1,0 +1,76 @@
+.psadmin{background:#f1f1f1;color:#303030;font:13px/1.45 "Segoe UI",Arial,sans-serif;--side:226px;min-height:100vh;padding:56px 0 0 var(--side)}
+.psadmin :is(h1,h2,h3){font:650 20px/1.35 "Segoe UI",sans-serif;letter-spacing:-.55px;margin:0;color:#202020}.psadmin h2{font-size:15px;letter-spacing:-.22px}
+.psadmin button:hover,.psadmin a:hover{color:#005bd3}
+.psadmin svg{stroke-width:2}
+.psbar,.psbrand,.psbar button,.pssearch,.psnav :is(button,a),.psh>div,.psh label,.psh button,.psitem,.psshort button,.psform{display:flex;align-items:center;gap:9px}
+.psbar{position:fixed;inset:0 0 auto;height:56px;background:#1a1a1a;color:white;padding:0 18px;z-index:21;gap:20px}
+.psbar button:hover{color:white;opacity:.86}.psbar .burger{display:none}.psbrand{font-weight:700;font-size:17px;letter-spacing:-.55px;margin-right:auto}.psbrand img{width:44px;margin:0 -6px}.psbar b{background:#bcebd2;color:#163932;padding:6px;border-radius:8px}
+.pssearch{background:#303030;border:1px solid #565656;color:#ddd;border-radius:9px;width:min(40vw,550px);position:absolute;left:50%;transform:translateX(-50%);padding:0 10px;height:34px}.pssearch input{flex:1;min-width:0;border:none;background:none;color:white;outline:none}.pssearch input::placeholder{color:#ccc}.pssearch kbd{font:11px Arial;color:#ccc}
+.pssearch>div{position:absolute;inset:40px 0 auto;background:white;color:#303030;border-radius:12px;box-shadow:0 8px 25px #0003;padding:8px}.pssearch>div button{padding:9px;width:100%;text-align:left;overflow-wrap:anywhere}.pssearch>div button:hover{background:#eee;color:#111}
+.psnav{position:fixed;inset:56px auto 0 0;width:var(--side);padding:18px 12px;background:#ebebeb;overflow:auto;z-index:20}.psnav :is(a,button){padding:7px 12px;width:100%;font-weight:550;border-radius:8px;margin-bottom:2px;color:#373737}.psnav :is(a,button):hover{background:#dedede;color:#111}.psnav .current{background:white;box-shadow:0 1px 2px #0001;font-weight:650}.psnav em{margin-left:auto;background:#ddd;border-radius:6px;padding:0 6px;font-style:normal;font-size:12px}.psnav small{display:block;padding:19px 12px 7px;font-size:12px;color:#626262}
+.psbody{width:min(100%,1100px);margin:auto;padding:25px 32px}.psh{margin-bottom:18px}.psh label,.psh button,.psshort button{background:white;border-radius:8px;box-shadow:0 1px 2px #0002,0 0 0 1px #0001;padding:6px 10px;font-weight:550;font-size:12px}.psh select{border:0;background:none}
+.psadmin .panel{padding:19px;background:white;border:0;box-shadow:0 1px 3px #0002,0 0 0 1px #0001;border-radius:14px;margin:8px 0 16px;min-width:0}
+.psadmin .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:0}.psadmin .stats button{text-align:left;padding:8px 12px;border-radius:9px;color:#303030}.psadmin .stats button:is(:hover,.chosen){background:#f3f3f3}.psadmin .stats span{display:inline;font-size:13px;font-weight:600;border-bottom:1px dashed #aaa}.psadmin .stats strong{display:block;font:650 23px "Segoe UI",sans-serif;margin:5px 0 0;letter-spacing:-.6px}
+.psadmin .trend{padding:10px 12px 15px}.plot{display:flex;padding:12px 10px 0;gap:14px}.plot>div{display:flex;flex-direction:column;justify-content:space-between;padding:3px 0 7px;text-align:right}.plot svg{flex:1;width:0;height:150px;overflow:visible}.axis{display:flex;justify-content:space-between;margin:0 6px 0 7%}.psadmin small{color:#656565;font-size:12px}.psshort{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 18px}
+.psadmin .list{padding:0;overflow:hidden}.psadmin .pad{padding:15px 18px}.psadmin .list .row button{font-size:13px;color:#005bd3}.psadmin table{font-size:13px;width:100%;border-collapse:collapse}.psadmin :is(th,td){font:inherit;white-space:nowrap;text-transform:none;letter-spacing:0;border-bottom:1px solid #eee;text-align:left;padding:10px 15px}.psadmin th{background:#f7f7f7;font-size:12px;font-weight:550;color:#606060}.psadmin td button{font-weight:600;color:#303030}.psadmin tr:hover{background:#f7f7f7}.psadmin .scrollTable{overflow:auto}.psadmin .duo{display:grid;grid-template-columns:1fr 1fr;gap:16px}.psadmin .duo .panel{margin:0}.psadmin .progress i{background:#139cef}.psadmin .line{font-size:13px}
+.psitem{justify-content:space-between;border-top:1px solid #eee;padding:12px 0;margin-top:6px;overflow-wrap:anywhere}.psitem button{text-align:left;font-weight:600}.psitem small{display:block;font-weight:400}.psform{margin:16px 0;flex-wrap:wrap}.psadmin :is(.psform input,.panel>input,.pseditor input,textarea){border:1px solid #aaa;padding:8px;border-radius:8px;font:inherit;max-width:100%}.psadmin .pseditor :is(input,textarea){width:100%;display:block;margin:5px 0 15px}.psadmin textarea{min-height:110px}.pseditor{margin:16px 0}.psform button,.pseditor button{background:#303030;color:white;padding:8px 14px;border-radius:8px}.psadmin :is(.psform,.pseditor) button:hover{color:white;background:#111}.psfiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:15px;margin-top:18px}.psfiles img{display:block;width:100%;height:125px;object-fit:contain}.psfoot{display:block;margin:22px 0}.psadmin .veil{z-index:35}.psadmin .drawer{font-size:14px;max-width:100%}
+@media(max-width:940px){.psadmin{padding-left:0}.psbar .burger{display:flex}.psnav{display:none}.psnav.shown{display:block}.shade{position:fixed;inset:0;background:#0004;z-index:19}.psbar span,.psbar .psbrand,.pssearch kbd{display:none}.pssearch{position:relative;left:auto;transform:none;flex:1;width:auto;min-width:0}.pssearch>div{width:min(75vw,400px)}.psbody{padding:18px 12px}.psadmin .stats{grid-template-columns:1fr 1fr}.psadmin .stats strong{font-size:20px}.psadmin .duo{grid-template-columns:1fr}.psh,.psh>div{flex-wrap:wrap;gap:8px}.psadmin .axis small{font-size:10px}.psadmin .plot svg{height:115px}.psadmin .filters{flex-wrap:wrap}.psadmin .filters label{min-width:0;width:100%}.psadmin .filters input{min-width:0}.psadmin .psshort button{flex:1;white-space:nowrap;justify-content:center}}
+.commerce.psadmin .psbody h1{font-size:23px;letter-spacing:-.7px}.commerce.psadmin .psbody h2{font-size:16px;letter-spacing:-.3px}.commerce.psadmin .psh select{padding:0;height:22px;width:auto;border:0;box-shadow:none}.psadmin .psnav button{font-family:"Segoe UI",sans-serif}
+@media(max-width:560px){.psadmin .list table:has(th:nth-child(6)){min-width:0;width:100%}.psadmin .list table:has(th:nth-child(6)) :is(th,td):is(:nth-child(2),:nth-child(3),:last-child){display:none}.psadmin .list table:has(th:nth-child(6)) :is(th,td){padding:10px 9px}.psadmin .list table:has(th:nth-child(6)) :nth-child(5){text-align:right}.psadmin .list .pad{padding:12px}}
+
+.psadmin .psnav{padding-top:10px;padding-bottom:24px;scrollbar-width:thin}.psadmin .psnav :is(button,a){padding:5px 11px}.psadmin .psnav small{padding-top:10px}
+.ops .opform{display:grid;gap:14px;margin:18px 0;max-width:780px}.ops label{display:block;font-weight:550}.ops :is(select,textarea,input:not([type=checkbox])){font:inherit;border:1px solid #aaa;background:white;display:block;margin-top:5px;border-radius:8px;padding:8px;max-width:100%;width:100%;color:#222}.ops input[type=color]{height:44px}.ops .dark{background:#303030;color:white;border-radius:9px;padding:8px 15px;justify-self:start;font-weight:600}.ops .dark:hover{background:#111;color:#fff}.ops .opart,.opvariant{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.ops .opart input{flex:1;min-width:120px}.ops .opvariant{border-top:1px solid #eee;padding:10px 0}.opvariant label{flex:1;min-width:100px}.opvariant .opart{flex:2}.opmsg:not(:empty){padding:10px;background:#ecf6fc;border-radius:8px;margin:10px 0}.ops .psitem{flex-wrap:wrap}.ops .psitem input{width:88px}.ops .optheme{padding:32px;color:white;border-radius:12px;text-align:center;margin-top:12px}.psadmin .optheme h3{color:white;font:32px Georgia;margin:14px 0}.ops code{overflow-wrap:anywhere}.ops small{white-space:pre-line}.ops h2{margin:12px 0}.psadmin .psnav .current{background:white}
+
+.shopArchive .counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:12px;border-block:1px solid #eee;padding:13px 0;margin:10px 0}.shopArchive .counts strong{display:block;font-size:21px}.shopArchive .dark{display:block;margin:12px 0 0}.shopArchive .psreceipt{border:1px solid #ddd;border-radius:10px;padding:12px;margin:10px 0;overflow-wrap:anywhere}.shopArchive .row{flex-wrap:wrap;gap:8px}.shopArchive .psform>*{flex:1;min-width:135px}.shopArchive .psitem button{max-width:100%}
+
+.psadmin .ops .optheme{overflow-wrap:anywhere}.psadmin .ops .optheme p{color:white;max-width:600px;margin:12px auto}.psadmin .ops .optheme b{display:inline-block;background:#fff;color:#132b3c;border-radius:7px;padding:8px 15px}.psadmin .ops .opform textarea[hidden]{display:none}.psadmin .ops .opform textarea[name=body]{font:13px/1.55 Consolas,monospace}.psadmin .ops .opform textarea[name=intro]{min-height:74px}
+
+.psbody .ta{color:#142f42;min-width:0;max-width:100%;font-size:14px;line-height:1.5}
+.ta section{min-width:0;background:white;border:1px solid #dae3e8;border-radius:14px;padding:clamp(14px,2vw,24px);margin:12px 0}
+.ta h2,.ta h3{margin:0 auto 10px 0;font:600 17px/1.35 Arial,sans-serif;color:#102f43}
+.ta h2{font-size:22px}
+.ta p,.ta small{color:#516779;font-size:13px}
+.ta .ta-controls,.ta .ta-picks{display:flex;flex-wrap:wrap;align-items:end;gap:10px;margin:12px 0}
+.ta .ta-controls label{display:grid;gap:5px;min-width:110px;max-width:100%;flex:1;color:#3b5263;font-size:13px}
+.psbody .ta :is(select,button,input:not([type=checkbox])){min-width:0;max-width:100%;min-height:38px;padding:7px 10px;border:1px solid #ccd9e0;border-radius:8px;background:white;color:#14364b;font:14px Arial,sans-serif}
+.ta :is(input:not([type=checkbox]),select){width:100%}
+.psbody .ta button:hover,.psbody .ta button:focus-visible{background:#112e42;color:white}
+.ta summary{color:#165368;cursor:pointer;font-weight:600;padding:8px 0}
+.ta .ta-picks span,.ta .ta-picks label{display:inline-flex;align-items:center;gap:6px}
+.ta .ta-picks span{background:#f1f6f8;padding:5px 8px;border-radius:6px}
+.ta .ta-picks button{min-height:26px;padding:3px 7px}
+.ta .ta-picks input{width:16px;height:16px;accent-color:#146875}
+.ta-grid,.ta-sections{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr))}
+.ta-grid>div{padding:14px;background:#f1f6f8;border-radius:10px}
+.ta-grid strong{display:block;font:600 28px/1.5 Arial,sans-serif;font-variant-numeric:tabular-nums}
+.ta-grid>div:first-child{background:#112f44;color:#fff}
+.ta-grid>div:first-child small{color:#ecd395}
+.ta-sections{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ta-sections section{margin:0}
+.ta-wide{grid-column:1/-1}
+.ta-scroll,.ta-cols{overflow:auto;max-height:440px}
+.ta-bar{display:grid;grid-template-columns:minmax(100px,1fr) minmax(40px,1.4fr) auto;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid #edf2f4;font-variant-numeric:tabular-nums}
+.ta-bar span{overflow-wrap:anywhere}
+.ta-bar div{background:#eff4f6}
+.ta-bar i,.ta-cols i{display:block;background:#19737a;border-radius:4px;height:9px}
+.ta-cols{display:flex;gap:12px;align-items:flex-end}
+.ta-cols>div{text-align:center;min-width:85px;flex:1;font-size:13px}
+.ta-cols i{margin:5px auto;width:65%}
+.ta table{width:100%;border-collapse:collapse}
+.ta table :is(th,td){padding:10px;white-space:nowrap;text-align:right;border-bottom:1px solid #e0e7eb}
+.ta table :is(th,td):first-child{text-align:left}
+.ta table th{position:sticky;top:0;background:#f1f6f8}
+@media(max-width:850px){.ta-sections{grid-template-columns:minmax(0,1fr)}.ta .ta-controls label{min-width:min(140px,100%)}}
+
+.psbody .ta .ta-grid button{display:flex;flex-direction:column;text-align:left;padding:16px 14px;gap:8px;border:1px solid #e4e9eb;background:#fff;box-shadow:0 1px 3px #13283a0a;color:#25394a;cursor:pointer}
+.psbody .ta .ta-grid button:is([aria-pressed=true],:hover,:focus-visible){color:#123749;border-color:#218777;background:#f0faf7}
+.ta-grid button span{font-weight:600;border-bottom:1px dashed #9aabb4}
+.ta-grid button small{font-size:12px}
+.ta-grid button strong{font-size:26px;line-height:1.1}
+.ta .ta-cols{min-height:156px;padding:14px 0 0;background:repeating-linear-gradient(to top,transparent 0 35px,#e7eef1 35px 36px)}
+.ta .ta-cols i{background:#26837b;max-width:60px;border-radius:5px 5px 0 0}
+.ta .ta-cols span{font-size:12px;color:#526775;background:white}
+.ta .ta-scroll tbody tr:hover{background:#f4f9fa}
+.ta .ta-scroll table td{font-variant-numeric:tabular-nums}
+.psbody .ta .ta-scroll td button{font-weight:600;color:#146759;background:transparent;border:0;text-decoration:underline;text-underline-offset:3px}
+.psbody .ta .ta-scroll td button:hover{color:#10293a}

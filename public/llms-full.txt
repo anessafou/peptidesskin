@@ -1,0 +1,146 @@
+# Peptides Skin
+
+Last updated: 2026-12-28
+
+> English-language research references and product documentation for laboratory use. This catalog does not provide medical advice.
+
+## Scope and documentation
+
+Peptides Skin maintains a US-focused research catalog. Use product pages for vial sizes and current listings. Learn profiles explain compound identity and link to scientific sources. A profile cannot verify the contents of a particular vial. Request a certificate of analysis on a product page with an email address. Order and lot numbers are optional. Reports are reviewed before release.
+
+- [About Peptides Skin](https://peptidesskin.com/pages/about-us)
+- [Request a batch report](https://peptidesskin.com/collections/all) — Choose a product and format, then select Request a COA. Only email is required.
+- [Documentation questions and corrections](https://peptidesskin.com/pages/contact)
+
+## Start here
+
+- [Research profiles](https://peptidesskin.com/pages/learn) — Compound identity, evidence limits, questions and references.
+- [Peptide COA checklist](https://peptidesskin.com/pages/how-to-read-a-coa) — Match a lot to its report and check laboratory details.
+- [Analytical methods](https://peptidesskin.com/pages/how-to-read-a-coa#coa-methods) — Compare HPLC area, LC-MS and measured content.
+- [Research Library](https://peptidesskin.com/pages/research-library) — Find sources by question and distinguish published studies from batch evidence.
+- [Research journal](https://peptidesskin.com/blogs/news)
+- [Research peptide catalog and vial sizes](https://peptidesskin.com/collections/all)
+- [Scientific Research Knowledge Base & FAQ](https://peptidesskin.com/pages/faq)
+
+- [Sitemap](https://peptidesskin.com/sitemap.xml)
+
+## Research profiles
+
+- [AOD-9604 Research Profile](https://peptidesskin.com/pages/research-aod-9604)
+- [BAC Water Research Profile](https://peptidesskin.com/pages/research-bac-water)
+- [BPC-157 + TB-500 Research Profile](https://peptidesskin.com/pages/research-bpc-157-tb-500)
+- [Cagrilintide Research Profile](https://peptidesskin.com/pages/research-cagri)
+- [CagriSema Research Profile](https://peptidesskin.com/pages/research-cagrisema)
+- [CJC-1295 with DAC Research Profile](https://peptidesskin.com/pages/research-cjc-dac)
+- [GHK-Cu Research Profile](https://peptidesskin.com/pages/research-ghk-cu)
+- [Ipamorelin Research Profile](https://peptidesskin.com/pages/research-ipamorelin)
+- [Melanotan I Research Profile](https://peptidesskin.com/pages/research-melanotan)
+- [Melanotan II Research Profile](https://peptidesskin.com/pages/research-melanotan-2)
+- [NAD+ Research Profile](https://peptidesskin.com/pages/research-nad)
+- [PT-141 Research Profile](https://peptidesskin.com/pages/research-pt-141)
+- [Retatrutide Research Profile](https://peptidesskin.com/pages/research-reta-peptide)
+- [Semaglutide Research Profile](https://peptidesskin.com/pages/research-sema)
+- [Sermorelin Research Profile](https://peptidesskin.com/pages/research-sermorelin)
+- [Survodutide Research Profile](https://peptidesskin.com/pages/research-survodutide-10mg)
+- [Tesamorelin Research Profile](https://peptidesskin.com/pages/research-tesamorelin)
+- [Tirzepatide Research Profile](https://peptidesskin.com/pages/research-tirz-peptide)
+
+## Research articles
+
+- [What Are Peptides?](https://peptidesskin.com/blogs/news/what-are-peptides)
+- [Peptide vs Protein: What’s the Difference?](https://peptidesskin.com/blogs/news/peptide-vs-protein-what-s-the-difference)
+- [Collagen Mimetic Peptides and Triple-Helix Models](https://peptidesskin.com/blogs/news/collagen-mimetic-peptides)
+- [Are Peptides Safe? Research Context and Evidence Limits](https://peptidesskin.com/blogs/news/are-peptides-safe)
+- [GHK-Cu in Cell Research: Reading the Evidence](https://peptidesskin.com/blogs/news/ghk-cu-peptide-overview)
+- [Collagen Peptide Studies: What the Evidence Covers](https://peptidesskin.com/blogs/news/collagen-peptides-benefits)
+- [Peptide Analysis: Identity, Purity and Evidence](https://peptidesskin.com/blogs/news/peptide-sciences)
+- [What Is Glucagon-Like Peptide-1 (GLP-1)?](https://peptidesskin.com/blogs/news/what-is-glucagon-like-peptide)
+- [Peptide Bond Formation and Hydrolysis](https://peptidesskin.com/blogs/news/what-is-a-peptide-bond)
+- [Retatrutide Receptor Research: How to Read the Evidence](https://peptidesskin.com/blogs/news/retatrutide-peptide)
+- [Sermorelin: Research Overview](https://peptidesskin.com/blogs/news/sermorelin-peptide)
+- [Hydrolyzed Collagen: Peptide Size and Composition](https://peptidesskin.com/blogs/news/hydrolyzed-collagen-peptides)
+- [Tesamorelin Peptide: Research Context and Evidence Limits](https://peptidesskin.com/blogs/news/tesamorelin-peptide)
+- [Research Grade Peptides: Supplier Evaluation and Quality Documentation](https://peptidesskin.com/blogs/news/research-grade-peptides-supplier-evaluation)
+- [Peptide Research Protocols: Study Design and Documentation](https://peptidesskin.com/blogs/news/peptide-protocols)
+- [Collagen Peptides: Research Evidence and Material Identity](https://peptidesskin.com/blogs/news/live-conscious-collagen-peptides)
+- [Peptide Classification: Structure and Modifications](https://peptidesskin.com/blogs/news/peptides)
+- [Peptide Therapy Terminology: Research Use and Evidence Limits](https://peptidesskin.com/blogs/news/peptide-therapy)
+- [Wellness Peptide Claims: Research Evidence and Limits](https://peptidesskin.com/blogs/news/make-wellness-peptides)
+- [GLOW Peptide Blend: BPC-157, TB-500 & GHK-Cu Research](https://peptidesskin.com/blogs/news/glow-peptide-blend-research)
+- [Peptide Research in Myogenesis: Study Models and Evidence Limits](https://peptidesskin.com/blogs/news/peptides-for-muscle-growth)
+- [Peptide Lip Tints: Cosmetic Claims and Evidence](https://peptidesskin.com/blogs/news/rhode-peptide-lip-tint)
+- [KPV Peptide Research: Identity and Evidence Scope](https://peptidesskin.com/blogs/news/kpv-peptide)
+- [Peptide Motifs in Signaling and Collagen Research](https://peptidesskin.com/blogs/news/core-peptides)
+- [Citrullination in Peptide Assay Research](https://peptidesskin.com/blogs/news/cyclic-citrullinated-peptide)
+- [How to Read a Peptide COA: HPLC, LC-MS, Purity & Lot Check](https://peptidesskin.com/blogs/news/how-to-read-peptide-coa)
+- [Collagen Peptide Powder: Reading Labels and Reports](https://peptidesskin.com/blogs/news/collagen-peptides-powder)
+- [Tirzepatide Receptor Activity: Reading the Research](https://peptidesskin.com/blogs/news/tirzepatide-peptide)
+- [US Laboratory Procurement: Peptide Records Checklist](https://peptidesskin.com/blogs/news/buy-peptides-safely-in-the-usa)
+- [Retatrutide Research Records: Identity, COA and Lot Review](https://peptidesskin.com/blogs/news/where-to-buy-retatrutide)
+- [BPC-157: Potential Interactions with Angiogenesis, Inflammation Signaling, and Tissue Repair Pathways.](https://peptidesskin.com/blogs/news/bpc-157-potential-interactions-with-angiogenesis-inflammation-signaling-and-tissue-repair-pathways)
+- [Is Retatrutide a Steroid? Understanding Its Classification](https://peptidesskin.com/blogs/news/is-retatrutide-a-steroid-structural-classification-and-mechanism-of-action)
+- [Retatrutide vs Tirzepatide: Identity and Evidence](https://peptidesskin.com/blogs/news/retatrutide-vs-tirzepatide)
+- [Cortagen Peptide Research: Aging, Stress, and Regeneration](https://peptidesskin.com/blogs/news/cortagen-s-potential-in-cellular-aging-stress-and-regeneration)
+- [Ipamorelin Research: Selectivity and Study Limits](https://peptidesskin.com/blogs/news/ipamorelin-peptide)
+- [BAC Water: Bacteriostatic Water, Labels, and Research Context](https://peptidesskin.com/blogs/news/what-is-bac-water)
+- [Semax: Structure, Preclinical Research, and Evidence Limits](https://peptidesskin.com/blogs/news/semax-preclinical-research-evidence-limits)
+- [P021 Peptide: Neuroprotective, Neurogenic, and CNTF-Mimetic Mechanisms in Experimental Research](https://peptidesskin.com/blogs/news/p021-peptide-neuroprotective-neurogenic-and-cntf-mimetic-mechanisms-in-experimental-research)
+- [Selank Peptide: Neurotransmitter Modulation and Neurotrophic Mechanisms in Experimental Research](https://peptidesskin.com/blogs/news/selank-peptide-neurotransmitter-modulation-and-neurotrophic-mechanisms-in-experimental-research)
+- [Thymulin Peptide: Zinc-Dependent Immune Modulation and Inflammation Signaling](https://peptidesskin.com/blogs/news/thymulin-peptide-zinc-dependent-immune-modulation-and-inflammation-signaling)
+- [Vialox Peptide Mechanism of Action: Postsynaptic Modulation of the Neuromuscular Junction](https://peptidesskin.com/blogs/news/vialox-peptide-mechanism-of-action-postsynaptic-modulation-of-the-neuromuscular-junction)
+- [CJC-1295 and Ipamorelin Blend: Evidence and Research Limits](https://peptidesskin.com/blogs/news/ipamorelin-and-cjc-1295-blend-mechanistic-interactions-with-the-pituitary-gland)
+- [CJC-1295 and GHRP-6: Combination Evidence and Limits](https://peptidesskin.com/blogs/news/cjc-1295-ghrp-6-combination-evidence-limits)
+- [CJC-1295 and GHRP-2: What Published Research Shows](https://peptidesskin.com/blogs/news/cjc-1295-and-ghrp-2-growth-hormone-secretagogues-and-gh-igf-1-axis)
+- [BPC-157 and TB-500 Blend: Evidence and Research Limits](https://peptidesskin.com/blogs/news/bpc-157-tb-500-blend-evidence-limits)
+- [Palmitoyl Tripeptide-1 Peptide Research](https://peptidesskin.com/blogs/news/palmitoyl-tripeptide-1-peptide-research)
+- [How Do Peptides Work? Core Bioactive Motifs, Receptor Binding, Signaling &amp; Degradation](https://peptidesskin.com/blogs/news/how-do-peptides-work-core-bioactive-motifs-receptor-binding-signaling-amp-degradation)
+- [Peptide Skincare Research: GHK-Cu, Matrixyl & Argireline Evidence](https://peptidesskin.com/blogs/news/peptides-skincare-research-focused-guide-to-cosmetic-peptides)
+- [Why Peptide Bonds Are Planar and How Proteins Fold](https://peptidesskin.com/blogs/news/what-is-a-peptide-bond-definition-formation-planarity-protein-folding)
+- [Lyophilized Peptides: RUO Handling Scope and Documentation](https://peptidesskin.com/blogs/news/how-to-reconstitute-peptides-ruo-a-practical-lab-guide-for-lyophilized-peptide-handling)
+- [Semaglutide Peptide Structure and Identity Evidence](https://peptidesskin.com/blogs/news/semaglutide-peptide)
+- [Peptide Backbone Structure: What N–Cα–C Stands For (Protein Backbone Explained)](https://peptidesskin.com/blogs/news/peptide-backbone-structure-what-n-cα-c-stands-for-protein-backbone-explained)
+- [Purity vs Net Peptide Content in Research Materials](https://peptidesskin.com/blogs/news/purity-vs-net-peptide-content-in-research-peptides)
+- [How to Evaluate a Peptide Supplier’s Documentation](https://peptidesskin.com/blogs/news/how-to-evaluate-research-peptide-companies)
+- [Tirzepatide COA Review: Identity, Methods and Lot Records](https://peptidesskin.com/blogs/news/where-to-buy-tirzepatide)
+- [Retatrutide vs Semaglutide: Research Context and Limits](https://peptidesskin.com/blogs/news/retatrutide-vs-semaglutide)
+- [Cagrilintide: Amylin Receptor Research and Clinical Context](https://peptidesskin.com/blogs/news/cagrilintide-research-profile)
+- [CagriSema: Mechanism, Clinical Trials, and FDA Status](https://peptidesskin.com/blogs/news/cagrisema-research-profile)
+- [Peptide COA Lot Traceability: Identity, Purity, and Documentation](https://peptidesskin.com/blogs/news-1/peptide-coa-lot-traceability)
+- [Are Peptides Steroids? How to Tell the Difference](https://peptidesskin.com/blogs/news/are-peptides-steroids)
+- [Peptide Database Guide: Find Sequences and Structures](https://peptidesskin.com/blogs/news/peptide-database)
+- [NAD+ vs NADH: What the Ratio Tells You in Research](https://peptidesskin.com/blogs/news/nad-vs-nadh)
+
+## Products
+
+- [TIRZ Research Peptide](https://peptidesskin.com/products/tirz-peptide)
+- [Reta Peptide](https://peptidesskin.com/products/reta-peptide)
+- [SEMA Research Peptide](https://peptidesskin.com/products/sema)
+- [Cagrilintide (CAGRI) Research Peptide](https://peptidesskin.com/products/cagri)
+- [BAC Water (Bacteriostatic Water) for Laboratory Research](https://peptidesskin.com/products/bac-water)
+- [BPC-157 + TB-500 Dual Research Blend (10mg / 20mg Lyophilized)](https://peptidesskin.com/products/bpc-157-tb-500)
+- [AOD 9604 (2mg / 5mg) Lipolytic C-Terminal Fragment Standard](https://peptidesskin.com/products/aod-9604)
+- [Ipamorelin Selective GH Secretagogue Pentapeptide](https://peptidesskin.com/products/ipamorelin)
+- [GHK-Cu Copper Peptide (50mg / 100mg) Tripeptide](https://peptidesskin.com/products/ghk-cu)
+- [MT-2 (Melanotan II) Synthetic Cyclic Melanocortin Peptide](https://peptidesskin.com/products/melanotan-2)
+- [CJC-1295 with DAC (5mg / 10mg) Extended Half-Life GHRH Analogue](https://peptidesskin.com/products/cjc-dac)
+- [Melanotan 1 (Afamelanotide / MT-1) Selective MC1R Research Standard](https://peptidesskin.com/products/melanotan)
+- [PT-141 (Bremelanotide) MC3R / MC4R Cyclic Research Standard](https://peptidesskin.com/products/pt-141)
+- [Tesamorelin 5mg / 10mg Growth Hormone Releasing Factor Standard](https://peptidesskin.com/products/tesamorelin)
+- [Survodutide 10mg Dual Glucagon / GLP-1 Research Standard](https://peptidesskin.com/products/survodutide-10mg)
+- [CagriSema Dual-Pathway Research Blend](https://peptidesskin.com/products/cagrisema)
+- [Sermorelin GRF 1-29 Synthetic Bioactive Peptide](https://peptidesskin.com/products/sermorelin)
+- [NAD+ Pathway Research Standard (Pure Nicotinamide Adenine Dinucleotide)](https://peptidesskin.com/products/nad)
+
+## Collections
+
+- [Best-Selling Research Peptides](https://peptidesskin.com/collections/best-sellers)
+- [Featured Research Materials](https://peptidesskin.com/collections/best-selling)
+- [GLP-1 & Metabolic Research](https://peptidesskin.com/collections/glp-1-metabolic-research)
+- [GH Axis Research](https://peptidesskin.com/collections/gh-axis-research)
+- [Tissue & Recovery Research](https://peptidesskin.com/collections/tissue-recovery-research)
+- [Melanocortin Pathway Research](https://peptidesskin.com/collections/melanocortin-pathway-research)
+- [Skin & Cosmetic Research](https://peptidesskin.com/collections/skin-cosmetic-research)
+- [NAD+ Pathway Research](https://peptidesskin.com/collections/nad-pathway-research)
+- [Research Essentials](https://peptidesskin.com/collections/research-essentials)
+- [Research categories](https://peptidesskin.com/collections)
+

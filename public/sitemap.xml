@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  
+  <sitemap>
+    <loc>https://peptidesskin.com/sitemap_agentic_discovery.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://peptidesskin.com/sitemap_products_1.xml?from=9206037348573&amp;to=9217882980573</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://peptidesskin.com/sitemap_pages_1.xml?from=125027254493&amp;to=165868208349</loc>
+    <lastmod>2026-12-28</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://peptidesskin.com/sitemap_collections_1.xml?from=446959386845&amp;to=452777181405</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://peptidesskin.com/sitemap_blogs_1.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://peptidesskin.com/sitemap_articles_1.xml</loc>
+    <lastmod>2026-12-28</lastmod>
+  </sitemap>
+</sitemapindex>

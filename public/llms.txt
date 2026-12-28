@@ -1,0 +1,26 @@
+# Peptides Skin
+
+Last updated: 2026-12-28
+
+> English-language research references and product documentation for laboratory use. This catalog does not provide medical advice.
+
+## Scope and documentation
+
+Peptides Skin maintains a US-focused research catalog. Use product pages for vial sizes and current listings. Learn profiles explain compound identity and link to scientific sources. A profile cannot verify the contents of a particular vial. Request a certificate of analysis on a product page with an email address. Order and lot numbers are optional. Reports are reviewed before release.
+
+- [About Peptides Skin](https://peptidesskin.com/pages/about-us)
+- [Request a batch report](https://peptidesskin.com/collections/all) — Choose a product and format, then select Request a COA. Only email is required.
+- [Documentation questions and corrections](https://peptidesskin.com/pages/contact)
+
+## Start here
+
+- [Research profiles](https://peptidesskin.com/pages/learn) — Compound identity, evidence limits, questions and references.
+- [Peptide COA checklist](https://peptidesskin.com/pages/how-to-read-a-coa) — Match a lot to its report and check laboratory details.
+- [Analytical methods](https://peptidesskin.com/pages/how-to-read-a-coa#coa-methods) — Compare HPLC area, LC-MS and measured content.
+- [Research Library](https://peptidesskin.com/pages/research-library) — Find sources by question and distinguish published studies from batch evidence.
+- [Research journal](https://peptidesskin.com/blogs/news)
+- [Research peptide catalog and vial sizes](https://peptidesskin.com/collections/all)
+- [Scientific Research Knowledge Base & FAQ](https://peptidesskin.com/pages/faq)
+
+- [Full directory](https://peptidesskin.com/llms-full.txt)
+- [Sitemap](https://peptidesskin.com/sitemap.xml)

@@ -1,0 +1,10 @@
+.env*
+.private
+.next
+node_modules
+.convex
+*.zip
+*.dpapi
+*.key
+.seed.jsonl
+server-sanitize.cjs

@@ -1,0 +1,41 @@
+{
+  "name": "peptidesskin-next-preview",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node make-seed.cjs",
+    "dev": "next dev --webpack -H 127.0.0.1 -p 3088",
+    "db": "convex dev --typecheck disable",
+    "seed": "node make-seed.cjs && convex import --table pages --append .seed.jsonl",
+    "build": "next build --webpack",
+    "start": "next start",
+    "prebuild": "node check-slugs.cjs && esbuild node_modules/sanitize-html/index.js --bundle --platform=node --format=cjs --outfile=server-sanitize.cjs && node build-store.cjs",
+    "predev": "npm run prebuild"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "convex": "^1.52.0",
+    "esbuild": "0.28.2",
+    "lucide-react": "^1.94.0",
+    "next": "^16.5.3",
+    "nodemailer": "11.4.1",
+    "playwright-core": "^1.66.1",
+    "postcss": "8.5.23",
+    "preact": "10.29.8",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanitize-html": "^2.19.0",
+    "sharp": "0.35.6"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "overrides": {
+    "convex": {
+      "ws": "8.23.4"
+    }
+  }
+}

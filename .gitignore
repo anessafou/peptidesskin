@@ -1,0 +1,15 @@
+.env*
+.private
+.next
+node_modules
+.convex
+*.zip
+*.dpapi
+*.key
+.vercel
+.seed.jsonl
+server-sanitize.cjs
+
+/public/store-assets/
+/data/store-styles.json
+/data/fast-styles.json

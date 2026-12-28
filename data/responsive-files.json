@@ -1,0 +1,398 @@
+{
+  "/cdn/shop/files/how-to-read-peptide-coa.png": {
+    "width": 1536,
+    "height": 1024,
+    "sizes": {
+      "360": "/product-media/res-how-to-read-peptide-coa-360.webp",
+      "512": "/product-media/res-how-to-read-peptide-coa-512.webp",
+      "720": "/product-media/res-how-to-read-peptide-coa-720.webp",
+      "1080": "/product-media/res-how-to-read-peptide-coa-1080.webp",
+      "1536": "/product-media/res-how-to-read-peptide-coa-1536.webp"
+    }
+  },
+  "/cdn/shop/files/peptide-research-library-peptides-skin.png": {
+    "width": 1536,
+    "height": 1024,
+    "sizes": {
+      "360": "/product-media/res-peptide-research-library-peptides-skin-360.webp",
+      "512": "/product-media/res-peptide-research-library-peptides-skin-512.webp",
+      "720": "/product-media/res-peptide-research-library-peptides-skin-720.webp",
+      "1080": "/product-media/res-peptide-research-library-peptides-skin-1080.webp",
+      "1536": "/product-media/res-peptide-research-library-peptides-skin-1536.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-aod-9604-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-aod-9604-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-aod-9604-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-aod-9604-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-aod-9604-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-aod-9604-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-bac-water-10ml-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-bac-water-10ml-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-bac-water-10ml-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-bac-water-10ml-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-bac-water-10ml-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-bac-water-10ml-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-bac-water-2ml-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-bac-water-2ml-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-bac-water-2ml-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-bac-water-2ml-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-bac-water-2ml-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-bac-water-2ml-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-bac-water-30ml-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-bac-water-30ml-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-bac-water-30ml-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-bac-water-30ml-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-bac-water-30ml-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-bac-water-30ml-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-bac-water-3ml-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-bac-water-3ml-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-bac-water-3ml-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-bac-water-3ml-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-bac-water-3ml-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-bac-water-3ml-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-bpc-157-tb-500-research-blend-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-bpc-157-tb-500-research-blend-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-bpc-157-tb-500-research-blend-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-bpc-157-tb-500-research-blend-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-bpc-157-tb-500-research-blend-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-bpc-157-tb-500-research-blend-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-cagri-10mg-research-vial.png": {
+    "width": 1024,
+    "height": 1024,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-cagri-10mg-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-cagri-10mg-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-cagri-10mg-research-vial-720.webp",
+      "1024": "/product-media/res-peptides-skin-cagri-10mg-research-vial-1024.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-cagri-5mg-research-vial.png": {
+    "width": 1672,
+    "height": 941,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-cagri-5mg-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-cagri-5mg-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-cagri-5mg-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-cagri-5mg-research-vial-1080.webp",
+      "1536": "/product-media/res-peptides-skin-cagri-5mg-research-vial-1536.webp",
+      "1672": "/product-media/res-peptides-skin-cagri-5mg-research-vial-1672.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-cagrisema-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-cagrisema-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-cagrisema-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-cagrisema-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-cagrisema-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-cagrisema-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-cjc-1295-dac-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-cjc-1295-dac-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-cjc-1295-dac-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-cjc-1295-dac-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-cjc-1295-dac-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-cjc-1295-dac-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-ghk-cu-copper-peptide-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-ghk-cu-copper-peptide-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-ghk-cu-copper-peptide-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-ghk-cu-copper-peptide-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-ghk-cu-copper-peptide-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-ghk-cu-copper-peptide-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-ipamorelin-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-ipamorelin-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-ipamorelin-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-ipamorelin-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-ipamorelin-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-ipamorelin-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-melanotan-1-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-melanotan-1-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-melanotan-1-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-melanotan-1-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-melanotan-1-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-melanotan-1-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-mt-2-melanotan-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-mt-2-melanotan-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-mt-2-melanotan-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-mt-2-melanotan-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-mt-2-melanotan-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-mt-2-melanotan-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-nad-plus-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-nad-plus-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-nad-plus-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-nad-plus-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-nad-plus-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-nad-plus-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-pt-141-bremelanotide-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-pt-141-bremelanotide-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-pt-141-bremelanotide-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-pt-141-bremelanotide-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-pt-141-bremelanotide-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-pt-141-bremelanotide-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-reta-10mg-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-reta-10mg-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-reta-10mg-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-reta-10mg-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-reta-10mg-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-reta-10mg-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-reta-15mg-research-vial.avif": {
+    "width": 2048,
+    "height": 2048,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-reta-15mg-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-reta-15mg-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-reta-15mg-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-reta-15mg-research-vial-1080.webp",
+      "1536": "/product-media/res-peptides-skin-reta-15mg-research-vial-1536.webp",
+      "2048": "/product-media/res-peptides-skin-reta-15mg-research-vial-2048.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-reta-20mg-research-vial.avif": {
+    "width": 2048,
+    "height": 2048,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-reta-20mg-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-reta-20mg-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-reta-20mg-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-reta-20mg-research-vial-1080.webp",
+      "1536": "/product-media/res-peptides-skin-reta-20mg-research-vial-1536.webp",
+      "2048": "/product-media/res-peptides-skin-reta-20mg-research-vial-2048.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-reta-30mg-research-vial.avif": {
+    "width": 2048,
+    "height": 2048,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-reta-30mg-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-reta-30mg-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-reta-30mg-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-reta-30mg-research-vial-1080.webp",
+      "1536": "/product-media/res-peptides-skin-reta-30mg-research-vial-1536.webp",
+      "2048": "/product-media/res-peptides-skin-reta-30mg-research-vial-2048.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-sema-10mg-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-sema-10mg-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-sema-10mg-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-sema-10mg-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-sema-10mg-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-sema-10mg-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-sema-15mg-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-sema-15mg-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-sema-15mg-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-sema-15mg-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-sema-15mg-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-sema-15mg-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-sema-5mg-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-sema-5mg-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-sema-5mg-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-sema-5mg-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-sema-5mg-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-sema-5mg-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-sermorelin-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-sermorelin-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-sermorelin-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-sermorelin-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-sermorelin-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-sermorelin-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-survodutide-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-survodutide-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-survodutide-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-survodutide-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-survodutide-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-survodutide-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tesamorelin-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-tesamorelin-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-tesamorelin-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-tesamorelin-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-tesamorelin-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-tesamorelin-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tirz-15mg-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-tirz-15mg-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-tirz-15mg-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-tirz-15mg-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-tirz-15mg-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-tirz-15mg-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tirz-20mg-gip-glp1-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-tirz-20mg-gip-glp1-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-tirz-20mg-gip-glp1-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-tirz-20mg-gip-glp1-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-tirz-20mg-gip-glp1-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-tirz-20mg-gip-glp1-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tirz-60mg-laboratory-reference-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-tirz-60mg-laboratory-reference-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-tirz-60mg-laboratory-reference-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-tirz-60mg-laboratory-reference-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-tirz-60mg-laboratory-reference-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-tirz-60mg-laboratory-reference-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tirzepatide-100mg-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-tirzepatide-100mg-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-tirzepatide-100mg-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-tirzepatide-100mg-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-tirzepatide-100mg-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-tirzepatide-100mg-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tirzepatide-10mg-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-tirzepatide-10mg-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-tirzepatide-10mg-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-tirzepatide-10mg-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-tirzepatide-10mg-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-tirzepatide-10mg-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tirzepatide-30mg-laboratory-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-tirzepatide-30mg-laboratory-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-tirzepatide-30mg-laboratory-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-tirzepatide-30mg-laboratory-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-tirzepatide-30mg-laboratory-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-tirzepatide-30mg-laboratory-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tirzepatide-5mg-research-vial.png": {
+    "width": 1254,
+    "height": 1254,
+    "sizes": {
+      "360": "/product-media/res-peptides-skin-tirzepatide-5mg-research-vial-360.webp",
+      "512": "/product-media/res-peptides-skin-tirzepatide-5mg-research-vial-512.webp",
+      "720": "/product-media/res-peptides-skin-tirzepatide-5mg-research-vial-720.webp",
+      "1080": "/product-media/res-peptides-skin-tirzepatide-5mg-research-vial-1080.webp",
+      "1254": "/product-media/res-peptides-skin-tirzepatide-5mg-research-vial-1254.webp"
+    }
+  },
+  "/cdn/shop/files/peptidesskin-peptide-logo_1.webp": {
+    "width": 512,
+    "height": 512,
+    "sizes": {
+      "360": "/product-media/res-peptidesskin-peptide-logo_1-360.webp",
+      "512": "/product-media/res-peptidesskin-peptide-logo_1-512.webp"
+    }
+  }
+}

@@ -1,0 +1,638 @@
+{
+  "/cdn/shop/files/peptides-skin-tirz-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-tirz-home-card-no-strength-1254-cae808547ab7.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-tirz-home-card-no-strength-540-4ac42e0cdc4a.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-reta-peptide-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-reta-peptide-home-card-no-strength-1254-2f2943f66c05.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-reta-peptide-home-card-no-strength-540-a587ac6f2736.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-sema-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-sema-home-card-no-strength-1254-afdc09cbdc3b.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-sema-home-card-no-strength-540-e56a12ba980a.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-cagri-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-cagri-home-card-no-strength-1254-1cfcd3bd42d7.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-cagri-home-card-no-strength-540-eeb3d2ec4c7c.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-bac-water-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-bac-water-home-card-no-strength-1254-589fc91656d9.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-bac-water-home-card-no-strength-540-7dd02dda5454.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-bpc-157-tb-500-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-bpc-157-tb-500-home-card-no-strength-1254-810bb26fa086.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-bpc-157-tb-500-home-card-no-strength-540-26cfd76507e2.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-aod-9604-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-aod-9604-home-card-no-strength-1254-d031e0f9ad29.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-aod-9604-home-card-no-strength-540-ef9a39cb494e.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-ipamorelin-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-ipamorelin-home-card-no-strength-1254-6219d07306d9.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-ipamorelin-home-card-no-strength-540-3eb7638d7fd4.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-ghk-cu-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-ghk-cu-home-card-no-strength-1254-cd169c8e3b2b.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-ghk-cu-home-card-no-strength-540-80548251ad01.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-melanotan-2-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-melanotan-2-home-card-no-strength-1254-9adb7ce5b9ff.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-melanotan-2-home-card-no-strength-540-0d0a438b9e42.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-cjc-dac-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-cjc-dac-home-card-no-strength-1254-f51496617fbd.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-cjc-dac-home-card-no-strength-540-589d35ea111b.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-melanotan-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-melanotan-home-card-no-strength-1254-e440a640fcc6.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-melanotan-home-card-no-strength-540-46b85b856404.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-pt-141-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-pt-141-home-card-no-strength-1254-f8e9f672a04f.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-pt-141-home-card-no-strength-540-c577d6900171.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tesamorelin-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-tesamorelin-home-card-no-strength-1254-728317c3a282.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-tesamorelin-home-card-no-strength-540-a0607e246c5b.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-survodutide-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-survodutide-home-card-no-strength-1254-d54586fea3ff.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-survodutide-home-card-no-strength-540-d2d44d79a6a5.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-cagrisema-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-cagrisema-home-card-no-strength-1254-4f7657fc7876.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-cagrisema-home-card-no-strength-540-0bd9d66a788b.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-sermorelin-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-sermorelin-home-card-no-strength-1254-e73b8c04c95a.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-sermorelin-home-card-no-strength-540-6575e6e4e20c.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-nad-home-card-no-strength.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-nad-home-card-no-strength-1254-4b89c550e2d3.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-nad-home-card-no-strength-540-287a42bdde6f.avif",
+      "w": 540,
+      "h": 540
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tirz-15mg-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-tirz-15mg-research-vial-1254-51a745692f34.avif","mobile":"/product-media/vial-500-59dd73f0dedfb90f.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-tirz-15mg-research-vial-800-edd4625def74.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tirzepatide-5mg-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-tirzepatide-5mg-research-vial-1254-5d0aa715dff4.avif","mobile":"/product-media/vial-500-329e723b6bf8ef0b.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-tirzepatide-5mg-research-vial-800-e2b6f1b7212d.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tirz-20mg-gip-glp1-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-tirz-20mg-gip-glp1-research-vial-1254-e0bd02a5c0c3.avif","mobile":"/product-media/vial-500-b29a8bebd9bf2995.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-tirz-20mg-gip-glp1-research-vial-800-c4e996f0eba9.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tirzepatide-30mg-laboratory-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-tirzepatide-30mg-laboratory-research-vial-1254-8cb99d7c0f30.avif","mobile":"/product-media/vial-500-3319cd903b80a76e.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-tirzepatide-30mg-laboratory-research-vial-800-b04fb443248e.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tirz-60mg-laboratory-reference-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-tirz-60mg-laboratory-reference-vial-1254-be09dadde10d.avif","mobile":"/product-media/vial-500-c0562bcbf19a4576.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-tirz-60mg-laboratory-reference-vial-800-37003ec28e9b.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tirzepatide-100mg-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-tirzepatide-100mg-research-vial-1254-e75ef692cd87.avif","mobile":"/product-media/vial-500-882237f0371a4140.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-tirzepatide-100mg-research-vial-800-be0301b16c1f.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tirzepatide-10mg-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-tirzepatide-10mg-research-vial-1254-fc5f6b07b88e.avif","mobile":"/product-media/vial-500-fca5dd2e284fe106.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-tirzepatide-10mg-research-vial-800-250f6627ded5.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-reta-10mg-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-reta-10mg-research-vial-1254-9c59d8def2f4.avif","mobile":"/product-media/vial-500-093bda4af8763001.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-reta-10mg-research-vial-800-a159ae774044.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-reta-15mg-research-vial.avif": {
+    "full": {
+      "url": "/product-media/peptides-skin-reta-15mg-research-vial-2048-63ec3d474bb4.avif","mobile":"/product-media/vial-500-a55ab2753f53a338.avif",
+      "w": 2048,
+      "h": 2048
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-reta-15mg-research-vial-800-2a15f688d0d7.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-reta-20mg-research-vial.avif": {
+    "full": {
+      "url": "/product-media/peptides-skin-reta-20mg-research-vial-2048-f2b60b96d662.avif","mobile":"/product-media/vial-500-c5ae3c559ce3a0ed.avif",
+      "w": 2048,
+      "h": 2048
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-reta-20mg-research-vial-800-255eba6de6e2.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-reta-30mg-research-vial.avif": {
+    "full": {
+      "url": "/product-media/peptides-skin-reta-30mg-research-vial-2048-8710f2870780.avif","mobile":"/product-media/vial-500-837d50bc5f25c3b9.avif",
+      "w": 2048,
+      "h": 2048
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-reta-30mg-research-vial-800-8bdf5a7ecd92.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-sema-5mg-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-sema-5mg-research-vial-1254-1f5f54b04bb5.avif","mobile":"/product-media/vial-500-ffee822f6c605183.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-sema-5mg-research-vial-800-572ec1716fd2.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-sema-10mg-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-sema-10mg-research-vial-1254-0efa02b5229b.avif","mobile":"/product-media/vial-500-72779e916755ff63.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-sema-10mg-research-vial-800-3583fca64ef7.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-sema-15mg-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-sema-15mg-research-vial-1254-8b88eec726da.avif","mobile":"/product-media/vial-500-859fc580490a6caf.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-sema-15mg-research-vial-800-8c574ad905c2.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-cagri-5mg-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-cagri-5mg-research-vial-1672-d3af6f36ccfc.avif",
+      "w": 1672,
+      "h": 941
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-cagri-5mg-research-vial-800-af778c253481.avif",
+      "w": 800,
+      "h": 450
+    }
+  },
+  "/cdn/shop/files/peptides-skin-cagri-10mg-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-cagri-10mg-research-vial-1024-98fbe443aafd.avif","mobile":"/product-media/vial-500-ae8d368f48c0da30.avif",
+      "w": 1024,
+      "h": 1024
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-cagri-10mg-research-vial-800-89da2fc4cbf3.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-bac-water-2ml-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-bac-water-2ml-research-vial-1254-40877f581807.avif","mobile":"/product-media/vial-500-0d18f2bcd4f4487a.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-bac-water-2ml-research-vial-800-d14d36f4ee4a.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-bac-water-3ml-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-bac-water-3ml-research-vial-1254-3dad451f1a07.avif","mobile":"/product-media/vial-500-20a93e71dc45cb2a.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-bac-water-3ml-research-vial-800-24a4f1662df3.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-bac-water-10ml-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-bac-water-10ml-research-vial-1254-d4c6836b81e0.avif","mobile":"/product-media/vial-500-8c3131ae2ad34387.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-bac-water-10ml-research-vial-800-11321fd58c7f.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-bac-water-30ml-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-bac-water-30ml-research-vial-1254-be4893ee9dd6.avif","mobile":"/product-media/vial-500-5bc3696ddfd22e3b.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-bac-water-30ml-research-vial-800-c77341396904.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-bpc-157-tb-500-research-blend-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-bpc-157-tb-500-research-blend-vial-1254-7ba514422cf3.avif","mobile":"/product-media/vial-500-dd5b9483ae78cb4a.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-bpc-157-tb-500-research-blend-vial-800-a1a6223e3d48.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-aod-9604-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-aod-9604-research-vial-1254-b0edcb18df35.avif","mobile":"/product-media/vial-500-9a23caa361a4b54d.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-aod-9604-research-vial-800-a479ff81c647.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-ipamorelin-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-ipamorelin-research-vial-1254-15b3d5797e39.avif","mobile":"/product-media/vial-500-4ada749dc2a307f5.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-ipamorelin-research-vial-800-8abd154f5278.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-ghk-cu-copper-peptide-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-ghk-cu-copper-peptide-research-vial-1254-07aeb4a71346.avif","mobile":"/product-media/vial-500-c228f08a74101ed8.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-ghk-cu-copper-peptide-research-vial-800-885dc550acac.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-mt-2-melanotan-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-mt-2-melanotan-research-vial-1254-02755b0bcc6c.avif","mobile":"/product-media/vial-500-51ebb4eab7a4f0e1.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-mt-2-melanotan-research-vial-800-371215dc9dd9.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-cjc-1295-dac-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-cjc-1295-dac-research-vial-1254-5256779d926a.avif","mobile":"/product-media/vial-500-fa411f246257fae8.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-cjc-1295-dac-research-vial-800-b2851eb1c526.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-melanotan-1-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-melanotan-1-research-vial-1254-5198f80e62c3.avif","mobile":"/product-media/vial-500-4475428c23b48550.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-melanotan-1-research-vial-800-ff736fd9ce0c.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-pt-141-bremelanotide-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-pt-141-bremelanotide-research-vial-1254-8206185c2e3b.avif","mobile":"/product-media/vial-500-4078d861a44981fb.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-pt-141-bremelanotide-research-vial-800-4c5851b5b45d.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-tesamorelin-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-tesamorelin-research-vial-1254-954e603f3dec.avif","mobile":"/product-media/vial-500-23b784de34405339.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-tesamorelin-research-vial-800-c372ad31a2f4.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-survodutide-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-survodutide-research-vial-1254-fb212c8e642e.avif","mobile":"/product-media/vial-500-15f51e6c13c7ee86.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-survodutide-research-vial-800-e3d15e4f06f9.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-cagrisema-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-cagrisema-research-vial-1254-66c473ac206b.avif","mobile":"/product-media/vial-500-d0e90c7e436cd11b.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-cagrisema-research-vial-800-c0abcce20312.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-sermorelin-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-sermorelin-research-vial-1254-8af48730e9b7.avif","mobile":"/product-media/vial-500-79bca3fdc6a81eb1.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-sermorelin-research-vial-800-e50e60943c74.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptides-skin-nad-plus-research-vial.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-nad-plus-research-vial-1254-2cc37e142f19.avif","mobile":"/product-media/vial-500-4e78c18374c0c6a7.avif",
+      "w": 1254,
+      "h": 1254
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-nad-plus-research-vial-800-811ce5b06a8e.avif",
+      "w": 800,
+      "h": 800
+    }
+  },
+  "/cdn/shop/files/peptidesskin-peptide-logo_1.webp": {
+    "full": {
+      "url": "/product-media/peptidesskin-peptide-logo-1-512-de9792ba4e3a.avif",
+      "w": 512,
+      "h": 512
+    },
+    "small": {
+      "url": "/product-media/peptidesskin-peptide-logo-1-128-fd59dd227378.avif",
+      "w": 128,
+      "h": 128
+    }
+  },
+  "/cdn/shop/files/peptides-skin-bac-water-hero.png": {
+    "full": {
+      "url": "/product-media/peptides-skin-bac-water-hero-1348-c187f50ebc24.avif",
+      "w": 1348,
+      "h": 1167
+    },
+    "small": {
+      "url": "/product-media/peptides-skin-bac-water-hero-800-72bc1bdd2001.avif",
+      "w": 800,
+      "h": 693
+    }
+  }
+}
